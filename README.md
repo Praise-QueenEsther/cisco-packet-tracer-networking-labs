@@ -22,4 +22,17 @@ Hands-on enterprise network design, switching, routing, VLAN segmentation, and n
 ### 4. Connected Edge & IoT Fundamentals
 - Simulated edge sensors, wireless controllers, and home/branch gateways in Packet Tracer to analyze device onboarding and the importance of isolating edge endpoints from core corporate LANs.
 
-*(Note: `.pkt` lab topology files and Packet Tracer screenshots can be uploaded directly to this repository).*
+
+## Lab Completion Previews 
+
+### 1. Cisco IOS Switch CLI Configuration & Verification (`Office-SW2`)
+![Cisco Switch CLI](cisco-switch-cli-config.png)
+
+### 2. Cisco Network Controller & Physical Rack Deployment
+![Cisco Network Controller](cisco-network-controller.png)
+
+### 3. Simulation Mode Packet & OSI Layer 3 Header Inspection
+![PDU OSI Analysis](packet-tracer-pdu-osi-analysis.png)
+
+### 4. Multi-Site ISP & Branch Cluster Topology
+![Multi-Site ISP Topology](multi-site-isp-topology.png)
